@@ -1,9 +1,6 @@
-# Lista de Compras
+Aplicação desenvolvida com React + TypeScript + Vite na aula de Front End Com o Matheus (Professor).
 
-Aplicação desenvolvida com React + TypeScript + Vite.
-
-## Como rodar
-
+Rodar:
 ```bash
 npm install
 npm run dev
